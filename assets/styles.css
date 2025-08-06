@@ -1,0 +1,258 @@
+/* Fonts */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfaff;
+  color: #4b2354;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  color: #4b2354;
+}
+
+/* Theme Colors */
+.text-purple {
+  color: #6a0dad;
+}
+
+.bg-purple {
+  background-color: #b28dd3;
+}
+
+.btn-purple {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+}
+
+.btn-purple:hover {
+  background-color: #551a8b;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #4b2354;
+  margin-bottom: 1.5rem;
+}
+
+/* Cards */
+.card-title {
+  color: #4b2354;
+  font-family: 'Playfair Display', serif;
+}
+
+.card {
+  transition: transform 0.3s ease-in-out;
+  border: none;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(106, 13, 173, 0.2);
+}
+
+/* Navbar */
+.navbar {
+  background-color: #f3e8ff;
+}
+
+.nav-link {
+  color: #4b2354 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #6a0dad !important;
+}
+
+/* Footer */
+footer {
+  background-color: #6a0dad;
+  color: #fff;
+}
+
+/* Wishlist Button */
+.wishlist-btn {
+  background-color: transparent;
+  border: 1px solid #6a0dad;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #6a0dad;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.wishlist-btn:hover {
+  background-color: #6a0dad;
+  color: white;
+}
+
+.wishlist-btn.active {
+  background-color: #6a0dad;
+  color: white;
+}
+
+/* Chat Widget */
+#chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 260px;
+  background-color: #f7e8ff;
+  border: 2px solid #6a0dad;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(106, 13, 173, 0.2);
+  z-index: 9999;
+}
+
+#chat-header {
+  background-color: #6a0dad;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: bold;
+}
+
+#chat-body {
+  padding: 10px;
+  display: none;
+  font-size: 14px;
+}
+
+#chat-body.hidden {
+  display: none;
+}
+
+#chat-body.show {
+  display: block;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  padding: 8px 15px;
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  z-index: 10000;
+  transition: background-color 0.3s;
+}
+
+#theme-toggle:hover {
+  background-color: #4b0c99;
+}
+
+/* Dark Theme */
+.dark-theme {
+  background-color: #2a1734;
+  color: #f3e8ff;
+}
+
+.dark-theme .card,
+.dark-theme .navbar,
+.dark-theme footer {
+  background-color: #3a2050;
+  color: #f3e8ff;
+}
+
+.dark-theme .btn-purple {
+  background-color: #f3e8ff;
+  color: #4b2354;
+}
+
+.dark-theme .wishlist-btn {
+  border-color: #f3e8ff;
+  color: #f3e8ff;
+}
+
+/* Contact Form */
+form .form-control {
+  border-radius: 0.5rem;
+  border: 1px solid #d9c2f1;
+}
+
+form .btn-submit {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+form .btn-submit:hover {
+  background-color: #4b0c99;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .btn-purple {
+    width: 100%;
+  }
+
+  #chat-widget {
+    width: 90%;
+    right: 5%;
+  }
+}
+
+#theme-toggle {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  padding: 8px 15px;
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+/* --- Dark Theme Support --- */
+body.dark-theme {
+  background-color: #1a1a2e;
+  color: #f0eaff;
+}
+
+body.dark-theme .navbar,
+body.dark-theme .bg-light,
+body.dark-theme .card {
+  background-color: #2f2f4f !important;
+  color: #f0eaff;
+}
+
+body.dark-theme .navbar a,
+body.dark-theme .nav-link,
+body.dark-theme .card-title,
+body.dark-theme .card-text {
+  color: #f0eaff !important;
+}
+
+body.dark-theme .btn {
+  background-color: #bb86fc;
+  color: white;
+}
+
+body.dark-theme footer {
+  background-color: #1a1a2e;
+  color: #f0eaff;
+}
+.justify-text {
+  text-align: justify;
+}
